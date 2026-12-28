@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets (.mat files)
+data/*.mat
+baselines/PAR_code/data/*.mat
+baselines/utils/plot_results_Paris.mat
+
+# Model weights / checkpoints
+models/
+*.pkl
+*.pth
+*.pt
+*.ckpt
+
+# Experiment outputs / results
+results/*.mat
+results/*.tif
+results/*.png
+baselines/PAR_code/results/*.mat
+baselines/PAR_code/results/*.tif
+baselines/PAR_code/results/*.png
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
