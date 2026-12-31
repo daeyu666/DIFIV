@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.npz
+*.npy
+*.mat
+*.csv
+*.json
+runs/
+data/
+server_bridge.py
